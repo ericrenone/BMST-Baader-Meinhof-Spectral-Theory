@@ -1,1 +1,1 @@
-# -BMST-Baader-Meinhof-Spectral-Theory
+# BMST-Baader-Meinhof-Spectral-Theory
